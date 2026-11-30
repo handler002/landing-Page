@@ -193,3 +193,15 @@ img {
   border: 2px solid white;
 }
 
+.footer {
+  background-color: #1f2937;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
