@@ -87,9 +87,11 @@ a {
   color: #f9faf8;
 }
 
-img {
-  height: 240px;
-  width: 500px;
+.hero-img img {
+  width: 450px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 .info-section {
