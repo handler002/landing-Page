@@ -6,7 +6,7 @@
 body {
   font-family: Roboto;
   padding: 0;
-  margin-top: 0;
+  margin: 0;
   height: 100vh;
 }
 
@@ -143,7 +143,7 @@ img {
 }
 
 .q-content {
-  width: 800px;
+  width: 1050px;
 }
 
 .q-text {
@@ -157,7 +157,7 @@ img {
   font-weight: 600;
   font-size: 24px;
   text-align: right;
-  padding-right: 20px;
+  padding-right: 50px;
 }
 .cta-section {
   height: 300px;
